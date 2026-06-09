@@ -1,0 +1,8 @@
+{
+  "name": "Stratum Architecture",
+  "description": "Minimalist architectural portfolio showcase and inquiry application for Stratum Design Group.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
